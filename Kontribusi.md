@@ -1,0 +1,1 @@
+Silakan berkontribusi dengan melakukan fork repositori ini dan mengirimkan pull request.
