@@ -1,6 +1,6 @@
 # WebDevCollaborationProject
 
-Ini adalah repository Stechoq FS: BAB 1. Version Control Git
+Ini adalah repository Stechoq FS: BAB 1. Version Control Git (Kelompok 5)
 
 ## Daftar Isi
 1. Struktur Proyek
